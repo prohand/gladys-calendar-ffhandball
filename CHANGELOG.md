@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.0.5] - 2026-11-24
 
 ### Changed
@@ -52,7 +56,8 @@ the notes of the version's GitHub Release.
   UI-driven Release workflow, multi-arch image build, GitHub Releases, Dependabot.
 - `SECURITY.md`, `CLAUDE.md` and this changelog.
 
-[Unreleased]: https://github.com/prohand/gladys-calendar-ffhandball/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-calendar-ffhandball/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/prohand/gladys-calendar-ffhandball/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/prohand/gladys-calendar-ffhandball/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-calendar-ffhandball/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/prohand/gladys-calendar-ffhandball/compare/v1.0.2...v1.0.3
